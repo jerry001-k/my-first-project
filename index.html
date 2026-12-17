@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+
+        <meta name="viewport" content="width=device-width", initial-scale="1.0">
+        
+            <meta name="description" content="personal portfolio of a BCA student and aspiring developer.">
+       
+            <title> MY PORTFOLIO | BCA Student</title>
+        
+            <link rel="stylesheet" href="style.css">
+    </head>
+   
+    <body>
+        <!---Header-->
+       <header>
+         <h2>MY PORTFOLIO</h2>
+        <button id="menu-toggle" aria-label="Open navigation menu" aria-expanded="false">
+            =
+        </button>
+
+         <nav id="navbar">
+            <a href="#home">HOME</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <button id="theme-toggle">🌙</button>
+       </header>
+
+     <!---Home-->
+       <section id="home">
+        <h1>Hello, i'm BCA Student</h1>
+        <p> Aspiring devloper | Python Learner | Future Data Analyst</p>
+         <a href="#projects">Explore My Projects</a>
+       </section>
+
+     <!---About-->
+       <section id="about">
+        <h2>About Me</h2>
+        <p> I am BCA student passionate about programming technology and building useful projects</p>
+       </section>
+
+    <!---Skilss-->
+       <section id="skills">
+        <h2>My Skills</h2>
+        <p class="skills-description"> HTML | CSS | JAVASCRIPT | PYTHON | SQL </p>
+        <div class="skills-list">
+            <div class="skill-card">
+                <h3>HTML</h3>
+                <p>Web Structure</p>
+            </div>
+
+             <div class="skill-card">
+                <h3>CSS</h3>
+                <p>Web Designing</p>
+            </div>
+
+             <div class="skill-card">
+                <h3>JavaScript</h3>
+                <p>Currently Learning</p>
+            </div>
+
+             <div class="skill-card">
+                <h3>SQL</h3>
+                <p>Database Management</p>
+            </div>
+
+             <div class="skill-card">
+                <h3>Pandas</h3>
+                <p>Data Analysis</p>
+            </div>
+
+        </div>
+       </section>
+
+
+    <!---Projects-->
+       <section id="projects">
+
+        <h2>MY Projects</h2>
+
+        <p class="projects-description"> MY PROGRAMMING PROJECTS WILL APPEAR HERE </p>
+       
+        <div class="projects-container">
+
+            <!--Project 1-->
+
+            <div class="project-card">
+                <h3> Student portfolio Website</h3>
+                <p>
+                    A personal portfolio website developed using HTML, CSS and JavaScript.
+                </p>
+                <p class="technology">
+                    HTML | CSS | JavaScript
+                </p>
+                <a href="https://github.com/jerry001-k/html-files.git"
+                   class="project-btn"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    View Project
+                </a>
+            </div>
+
+            <!-- project 2-->
+            <div class="project-card">
+                <h3> Python Data Analysis</h3>
+                <p>
+                    A data analysis project using Python, pandas and Matplotlib.
+                </p>
+                <p class="technology">
+                    Python | Pandas | Matplotlib
+                </p>
+                <a href="https://github.com/jerry001-k/python-analysis.git" 
+                   class="project-btn"
+                   target="_blank"
+                    rel="noopener noreferrer">
+                    View Project
+                </a>
+            </div>
+
+            <!--project 3-->
+            <div class="project-card">
+                <h3>SQL Database Project </h3>
+                <p>
+                    A database project to practice SQL queries and data management.
+                </p>
+
+                <p class="technology">
+                    SQL | MYSQL
+                </p>
+
+                <a href="https://github.com/jerry001-k/mysql-sql-projects.git" 
+                   class="project-btn" 
+                   target="_blank"
+                    rel="noopener noreferrer">
+                    View Project
+                </a>
+
+            </div>
+        </div>
+       </section>
+
+
+    <!---Contact-->
+    <section id="contact">
+
+        <h2>Contact Me </h2>
+        
+
+        <p class="contact-discription"> 
+            Have a project idea or want to connect? Feel free to reach out. </p>
+       <a href="mailto:sp6826497@gmail.com" class="contact-btn">
+        Send me an Email
+       </a>
+       <div class="social-links">
+
+        <a href="https://github.com/jerry001-k" target="_blank">
+            GitHub
+        </a>
+         <a href="https://www.linkedin.com/in/sahil-patel-b91a97277" target="_blank">
+            Linkdin
+
+         </a>
+
+        <a href="https://wa.me/917861864565" target="_blank" rel="noopener noreferrer">
+            WhatsApp
+        </a>
+
+       </div>
+    </section>
+
+    <!---Footer-->
+       <footer>
+        <p>@ <span id="copyright-year"></span> My portfolio. All rights Resereved</p>
+
+        <p> Designed & developed by me </p>
+       </footer>
+    
+        <button id="back-to-top" aria-label="Back to top"> 
+            ↑
+        </button>
+
+       <script src="script.js"></script>
+
+    </body>
+</html>
